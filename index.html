@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gabriel Silva Martins | Desenvolvedor Web</title>
+<meta name="description" content="Portfólio de Gabriel Silva Martins — desenvolvedor web júnior apaixonado por tecnologia, front-end e criação de projetos digitais.">
+<meta name="author" content="Gabriel Silva Martins">
+<meta name="theme-color" content="#050507">
+<meta property="og:title" content="Gabriel Silva Martins | Desenvolvedor Web">
+<meta property="og:description" content="Sites, jogos e aplicações web feitos do zero com HTML, CSS e JavaScript.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050507'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' fill='%23ff0a3c' text-anchor='middle'%3EGSM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="ld"><pre><span style="animation-delay:.1s">&gt; iniciando <b>GSM</b>.portfolio…</span><span style="animation-delay:.5s">&gt; carregando módulos ........ <b>[OK]</b></span><span style="animation-delay:.9s">&gt; compilando interface ...... <b>[OK]</b></span><span style="animation-delay:1.3s">&gt; bem-vindo, visitante_</span><i></i></pre></div>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<div id="bar"></div><div id="dot"></div><div id="ring"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a href="#hero" class="logo" aria-label="Início">&lt;<b>GSM</b>/&gt;</a>
+  <ul class="links" id="links">
+    <li><a href="#hero">Início</a></li><li><a href="#about">Sobre</a></li><li><a href="#skills">Skills</a></li>
+    <li><a href="#repos">Projetos</a></li><li><a href="#timeline">Jornada</a></li><li><a href="#contact">Contato</a></li>
+  </ul>
+  <button class="burger" id="burger" aria-label="Abrir menu"><i class="fas fa-bars"></i></button>
+</header>
+<nav class="mm" id="mm" aria-label="Menu"></nav>
+
+<main id="main">
+<section class="hero" id="hero"><div class="wrap">
+  <div class="hg">
+    <div>
+      <span class="pill">Aberto a oportunidades</span>
+      <p class="hi" id="hGreet"></p>
+      <h1 id="hName"></h1>
+      <p class="role" id="hRole"></p>
+      <p class="typ" id="typ"></p>
+      <div class="hb">
+        <a href="#repos" class="btn p"><i class="fas fa-rocket"></i> Ver projetos</a>
+        <a href="#contact" class="btn o"><i class="fas fa-envelope"></i> Contato</a>
+      </div>
+    </div>
+    <div class="ph">
+      <div class="fr">GSM<img id="hPhoto" alt="Foto de Gabriel Silva Martins"></div>
+      <span class="o"></span><span class="c a"></span><span class="c b"></span>
+      <div class="chip"><i class="fab fa-html5"></i>HTML5</div><div class="chip"><i class="fab fa-css3-alt"></i>CSS3</div><div class="chip"><i class="fab fa-js-square"></i>JavaScript</div>
+    </div>
+  </div>
+  <div class="stats card rv" id="stats"></div>
+</div></section>
+
+<section class="sec" id="about"><div class="wrap">
+  <div class="sh rv" data-l="Conheça-me" data-t="Sobre <span>Mim</span>"></div>
+  <div class="ag">
+    <div class="at rv" id="aText"></div>
+    <div class="rv" style="--d:.1s">
+      <div class="card term"><div class="tb"><i></i><i></i><i></i><span>gabriel.js</span></div>
+<pre><span class="k">const</span> <span class="v">gabriel</span> = {
+  role: <span class="s">"Dev Web Júnior"</span>,
+  foco: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JS"</span>],
+  local: <span class="s">"Samambaia Sul, DF"</span>,
+  proximoPasso: <span class="s">"React ou Vue"</span>,
+  procurando: <span class="s">"1ª oportunidade"</span>
+};</pre></div>
+      <div class="hl" id="aHl"></div>
+    </div>
+  </div>
+  <div class="info grid" id="info"></div>
+</div></section>
+
+<section class="sec" id="skills"><div class="wrap">
+  <div class="sh rv" data-l="Expertise" data-t="Minhas <span>Habilidades</span>"></div>
+  <div class="sk grid" id="sk"></div>
+  <div class="soft grid" id="soft"></div>
+  <div class="mq" aria-hidden="true"><div class="mt" id="mt"></div></div>
+</div></section>
+
+<section class="sec" id="repos"><div class="wrap">
+  <div class="sh rv" data-l="Portfólio" data-t="Meus <span>Projetos</span>"></div>
+  <div class="rg grid" id="rg"></div>
+  <div class="cta rv"><a class="btn p" id="allGh" target="_blank" rel="noopener"><i class="fab fa-github"></i> Ver todos no GitHub</a></div>
+</div></section>
+
+<section class="sec" id="gallery"><div class="wrap">
+  <div class="sh rv" data-l="Ambiente" data-t="Meu Espaço de <span>Trabalho</span>"></div>
+  <div class="gg grid" id="gg"></div>
+</div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagem ampliada"><button id="lbx" aria-label="Fechar"><i class="fas fa-times"></i></button><img id="lbi" alt=""></div>
+
+<section class="sec" id="achievements"><div class="wrap">
+  <div class="sh rv" data-l="Méritos" data-t="Minhas <span>Conquistas</span>"></div>
+  <div class="ach grid" id="ach"></div>
+</div></section>
+
+<section class="sec" id="timeline"><div class="wrap">
+  <div class="sh rv" data-l="Jornada" data-t="Minha <span>Timeline</span>"></div>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<section class="sec" id="goals"><div class="wrap">
+  <div class="sh rv" data-l="Futuro" data-t="Meus <span>Objetivos</span>"></div>
+  <div class="gl grid" id="gl"></div>
+</div></section>
+
+<section class="sec" id="contact"><div class="wrap">
+  <div class="sh rv" data-l="Fale Comigo" data-t="Entre em <span>Contato</span>"></div>
+  <div class="cb card rv">
+    <h3>Vamos construir algo <span>incrível</span> juntos?</h3>
+    <p>Estou buscando minha primeira oportunidade como desenvolvedor. Me chame para conversar!</p>
+    <button class="btn p" id="copyMail"><i class="fas fa-copy"></i> Copiar e-mail</button>
+  </div>
+  <div class="cg grid" id="cg"></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="fb">
+    <p><b>&lt;GSM/&gt;</b> &nbsp;<span id="fMsg"></span></p>
+    <div class="fs" id="fs"></div>
+    <p id="fCp"></p>
+  </div>
+</footer>
+<button id="top" aria-label="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+<div id="toast" role="status"></div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

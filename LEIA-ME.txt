@@ -1,0 +1,14 @@
+PORTFÓLIO — Gabriel Silva Martins
+
+index.html       estrutura (HTML)
+css/style.css    visual (cores do tema nas variáveis :root, no topo)
+css/all.min.css  ícones Font Awesome (usa a pasta fonts/)
+js/script.js     conteúdo + interações (edite o objeto D, no topo)
+images/          prints dos projetos (já incluídos)
+fonts/           fontes do Font Awesome
+
+FOTOS QUE VOCÊ PRECISA COLOCAR EM images/ (com estes nomes):
+  57c114f2-396c-41f7-bc13-e496e7ac20f1.jpeg   sua foto
+  deee1bf7-abcd-4562-bf8f-dbb09972a01e.jpeg   WSL
+  7b084547-641e-426b-b560-42d53f856897.jpeg   editor de código
+  5a90b95f-df04-431d-94a3-798b4fd7a06d.jpeg   GitHub
